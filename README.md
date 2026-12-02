@@ -208,3 +208,9 @@ java -cp out kiosk.OrderValidationTest
 [발표자료 PDF 다운로드](docs/cafe-kiosk-presentation.pdf)
 
 15쪽 구성으로 프로젝트 소개, 최종 UML, OOP 적용 코드, 설계 개선, 기능 구현·테스트, AI 활용, 팀원별 역할을 담았습니다. 개인별 직접 수정 이력과 최신 GUI 전체 흐름의 최종 확인 결과는 제출 전에 보완합니다.
+
+## 코드 이해 및 발표 준비
+
+[클래스 구조와 주문 흐름 설명](docs/code-understanding.md)
+
+상품 선택부터 장바구니, 할인, 결제, 영수증까지의 메소드 호출과 OOP 적용 이유, 발표 질문을 정리했습니다.
